@@ -1,0 +1,13 @@
+# 打包产物（用 `npx @vscode/vsce package` 重新生成）
+*.vsix
+
+# 依赖与编辑器/系统垃圾
+node_modules/
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+
+# 临时文件
+*.tmp
+*.log
