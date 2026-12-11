@@ -1,0 +1,42 @@
+{
+  "name": "darcula-one-dark-pro-mix",
+  "displayName": "Darcula × One Dark Pro Mix",
+  "description": "JetBrains Darcula UI with One Dark Pro syntax highlighting — a hybrid dark theme: Darcula colours for the editor chrome, One Dark Pro colours for the lexer.",
+  "version": "1.0.5",
+  "publisher": "kawai",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.60.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "dark theme",
+    "dark",
+    "darcula",
+    "jetbrains",
+    "intellij",
+    "pycharm",
+    "one dark pro",
+    "onedark",
+    "atom",
+    "mix",
+    "hybrid"
+  ],
+  "icon": "icon.png",
+  "galleryBanner": {
+    "color": "#3C3F41",
+    "theme": "dark"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "label": "Darcula × One Dark Pro Mix",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Darcula-One-Dark-Pro-Mix-color-theme.json"
+      }
+    ]
+  }
+}
